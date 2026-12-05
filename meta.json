@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "genereLe": "2026-12-05T10:54:04.296Z",
+ "datePrix": "2026-12-05",
+ "createdAt": "2026-12-05T00:53:12+0100",
+ "catalogue": "catalogue-fr.ba8efb09.json",
+ "scelles": "scelles-fr.d96bb847.json",
+ "prix": "prix/2026-12-05.json",
+ "historique": {
+  "debut": "2024-12-30",
+  "fin": "2026-12-05"
+ },
+ "logos": "logos.json",
+ "scan": "scan/empreintes-332ba8c6.bin"
+}
